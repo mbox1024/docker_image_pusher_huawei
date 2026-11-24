@@ -1,5 +1,8 @@
-# victoriametrics vmauth
-# victoriametrics/vmauth:v1.148.0
-victoriametrics/vmauth:v1.147.0
-victoriametrics/vmauth:v1.146.0
-victoriametrics/vmauth:v1.145.0
+nginx:1.30.8
+nginx:1.30.8-alpine-slim
+nginx:1.30.7
+nginx:1.30.7-alpine-slim
+nginx:1.30.6
+nginx:1.30.6-alpine-slim
+nginx:1.30.5
+nginx:1.30.5-alpine-slim
